@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MRI Viewer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="sidebar-head">
+          <p class="eyebrow">MRI Study</p>
+          <h1>Image Viewer</h1>
+          <p id="study-meta" class="muted"></p>
+        </div>
+        <div id="series-list" class="series-list"></div>
+      </aside>
+
+      <main class="viewer">
+        <header class="viewer-head">
+          <div>
+            <p class="eyebrow">Series</p>
+            <h2 id="series-title">Loading...</h2>
+          </div>
+          <div id="image-meta" class="image-meta"></div>
+        </header>
+
+        <section class="canvas-wrap">
+          <img id="viewer-image" alt="MRI slice" />
+        </section>
+
+        <footer class="controls">
+          <button id="prev-button" type="button">Previous</button>
+          <div class="slider-wrap">
+            <label for="slice-slider">Slice</label>
+            <input id="slice-slider" type="range" min="1" max="1" value="1" />
+            <p id="slice-label" class="muted"></p>
+          </div>
+          <button id="next-button" type="button">Next</button>
+        </footer>
+      </main>
+    </div>
+
+    <script src="./manifest.js"></script>
+    <script src="./app.js"></script>
+  </body>
+  </html>
